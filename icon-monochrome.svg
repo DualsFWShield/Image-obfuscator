@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <mask id="dfws-mono-cut-dfwblur">
+      <rect width="1024" height="1024" fill="black" />
+      <g fill="white">
+        <rect x="260" y="294" width="388" height="340" rx="56" />
+      </g>
+      <g fill="black" stroke="black" stroke-width="28" stroke-linejoin="round" stroke-linecap="round">
+        <rect x="444" y="424" width="320" height="316" rx="56" />
+      </g>
+    </mask>
+  </defs>
+  <g fill="#FFFFFF" mask="url(#dfws-mono-cut-dfwblur)">
+    <rect width="1024" height="1024" />
+  </g>
+  <g fill="#FFFFFF">
+    <path fill-rule="evenodd" d="M 500,424 H 708 A 56,56 0 0,1 764,480 V 684 A 56,56 0 0,1 708,740 H 500 A 56,56 0 0,1 444,684 V 480 A 56,56 0 0,1 500,424 Z M 508,492 V 560 H 576 V 492 Z M 632,492 V 560 H 700 V 492 Z M 508,616 V 684 H 576 V 616 Z M 632,616 V 684 H 700 V 616 Z" />
+  </g>
+</svg>

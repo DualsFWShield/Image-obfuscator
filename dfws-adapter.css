@@ -42,7 +42,7 @@
 /* Sliding pill nav bar */
 :root[data-dfws-app="dfwblur"] .tabs-navigation.has-sliding-pill {
   position: relative;
-  touch-action: none;
+  touch-action: pan-y;
   user-select: none;
   -webkit-user-select: none;
 }
@@ -90,18 +90,10 @@
 :root[data-dfws-app="dfwblur"][data-dfws-style="nothing"] .tabs-navigation,
 :root[data-dfws-app="dfwblur"][data-dfws-style="nothing"] .panel-card,
 :root[data-dfws-app="dfwblur"][data-dfws-style="nothing"] .modal-box {
-  background: #121212 !important;
-  border: 1px solid #262626 !important;
+  background: var(--dfws-surface) !important;
+  border: 1px solid var(--dfws-border) !important;
   box-shadow: none !important;
   backdrop-filter: none !important;
-}
-
-:root[data-dfws-app="dfwblur"][data-dfws-style="nothing"][data-dfws-scheme="light"] .app-header,
-:root[data-dfws-app="dfwblur"][data-dfws-style="nothing"][data-dfws-scheme="light"] .tabs-navigation,
-:root[data-dfws-app="dfwblur"][data-dfws-style="nothing"][data-dfws-scheme="light"] .panel-card,
-:root[data-dfws-app="dfwblur"][data-dfws-style="nothing"][data-dfws-scheme="light"] .modal-box {
-  background: #f5f5f5 !important;
-  border-color: #d4d4d4 !important;
 }
 
 /* Flat */
