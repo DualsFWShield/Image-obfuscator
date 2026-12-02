@@ -1,12 +1,21 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html
+    lang="fr"
+    data-dfws-app="dfwblur"
+    data-dfws-default-style="liquid-glass"
+    data-dfws-default-preset="dark-gold"
+    data-dfws-default-accent="#F59E0B"
+>
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Obscurify Pro — Suite Cryptographique & Obfuscation d'Images</title>
-    <meta name="description" content="Obscurify Pro: Protection d'images, obfuscation mathématique réversible, stéganographie avancée et suppression de métadonnées. 100% local et sécurisé.">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>DFWBlur — Suite Cryptographique & Obfuscation d'Images</title>
+    <meta name="description" content="DFWBlur: Protection d'images, obfuscation mathématique réversible, stéganographie avancée et suppression de métadonnées. 100% local et sécurisé.">
     <link rel="manifest" href="manifest.json">
-    <meta name="theme-color" content="#6366f1">
+    <link rel="icon" type="image/svg+xml" href="icon.svg">
+    <link rel="apple-touch-icon" href="icon.svg">
+    <meta name="theme-color" content="#0a0a0a" id="meta-theme-color">
+    <script>(function(){try{var r=document.documentElement,id=r.getAttribute('data-dfws-app')||'dfwblur',s=JSON.parse(localStorage.getItem('dfws_theme_v1_'+id)||localStorage.getItem('dfws_theme_v1_shared')||'{}');r.setAttribute('data-dfws-style',s.style||r.getAttribute('data-dfws-default-style')||'liquid-glass');r.setAttribute('data-dfws-preset',s.preset||r.getAttribute('data-dfws-default-preset')||'dark-gold');if(s.preset==='light')r.setAttribute('data-dfws-scheme','light');}catch(_){}})();</script>
     
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -16,7 +25,9 @@
     <!-- External Lib: JSZip for Batch & Forensic exports -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
 
+    <link rel="stylesheet" href="https://ui.dualsfwshield.be/DFWS-Core/css/dfws-core.css" crossorigin="anonymous">
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="dfws-adapter.css">
 </head>
 <body>
     <!-- Ambient Background Lights -->
@@ -29,17 +40,13 @@
     <!-- App Top Bar -->
     <header class="app-header">
         <div class="brand-wrapper">
-            <div class="brand-logo" aria-hidden="true">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                    <rect x="3" y="11" width="18" height="11" rx="3" ry="3"></rect>
-                    <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
-                    <circle cx="12" cy="16" r="1.5" fill="currentColor"></circle>
-                </svg>
+            <div class="brand-logo" aria-hidden="true" style="padding:0;background:transparent;">
+                <img src="icon.svg" alt="DFWBlur" style="width:36px;height:36px;border-radius:10px;display:block;">
             </div>
             <div class="brand-titles">
                 <div style="display:flex;align-items:center;gap:8px;">
-                    <h1>Obscurify</h1>
-                    <span class="brand-badge">Pro v4.0</span>
+                    <h1>DFWBlur</h1>
+                    <span class="brand-badge">Studio</span>
                 </div>
             </div>
         </div>
@@ -51,6 +58,8 @@
             </div>
             <button id="audio-toggle" class="btn-icon" title="Effets sonores (Activé)">🔊</button>
             <button id="theme-toggle" class="btn-icon" title="Changer de thème">🌙</button>
+            <button type="button" id="btn-dfwblur-appearance" class="btn-icon" title="Apparence &amp; Thème DFWS" aria-label="Apparence &amp; Thème DFWS">🎨</button>
+            <button type="button" id="btn-dfwblur-switcher" class="btn-icon" title="Suite DFWApps" aria-label="Ouvrir le sélecteur d'applications DFWApps">⊞</button>
             <button id="help-toggle" class="btn-icon" title="Raccourcis & Aide">?</button>
         </div>
     </header>
@@ -703,6 +712,7 @@
 
     <!-- Application Script -->
     <script src="app.js"></script>
+    <script type="module" src="dfws-bridge.js"></script>
     <script>
         if ('serviceWorker' in navigator) {
             navigator.serviceWorker.register('./sw.js').catch(() => {});

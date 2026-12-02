@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <defs>
+    <linearGradient id="bg-dfwblur" x1="48" y1="24" x2="464" y2="488" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#171E2E"/>
+      <stop offset="55%" stop-color="#0C101A"/>
+      <stop offset="100%" stop-color="#06080E"/>
+    </linearGradient>
+    <radialGradient id="glow-dfwblur" cx="50%" cy="38%" r="58%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.34"/>
+      <stop offset="65%" stop-color="#EF4444" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#EF4444" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rim-dfwblur" x1="256" y1="12" x2="256" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.44"/>
+      <stop offset="35%" stop-color="#F59E0B" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="shield-dfwblur" x1="256" y1="54" x2="256" y2="462" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#EF4444" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="glyph-dfwblur" x1="128" y1="110" x2="384" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="38%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#EF4444"/>
+    </linearGradient>
+  </defs>
+  <!-- Unified DFW Squircle Base -->
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#bg-dfwblur)"/>
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#glow-dfwblur)"/>
+  <rect x="19" y="19" width="474" height="474" rx="109" stroke="url(#rim-dfwblur)" stroke-width="5"/>
+  <!-- Top Specular Horizon -->
+  <path d="M96 42 C176 28, 336 28, 416 42" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="4" stroke-linecap="round"/>
+  <!-- Inner DFW Shield Crest -->
+  <path d="M256 64 L408 118 V246 C408 344 338 418 256 448 C174 418 104 344 104 246 V118 Z"
+        fill="url(#shield-dfwblur)" stroke="#F59E0B" stroke-opacity="0.52" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M256 80 L392 128 V244 C392 330 330 398 256 426 C182 398 120 330 120 244 V128 Z"
+        stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="2" stroke-linejoin="round"/>
+  <!-- App Emblem -->
+    <circle cx="256" cy="250" r="80" fill="url(#glyph-dfwblur)" fill-opacity="0.16" stroke="url(#glyph-dfwblur)" stroke-width="13"/>
+  <rect x="208" y="204" width="42" height="42" rx="8" fill="#FFFFFF" fill-opacity="0.9"/>
+  <rect x="260" y="204" width="42" height="42" rx="8" fill="#F59E0B" fill-opacity="0.7"/>
+  <rect x="208" y="256" width="42" height="42" rx="8" fill="#F59E0B" fill-opacity="0.7"/>
+  <rect x="260" y="256" width="42" height="42" rx="8" fill="#FFFFFF" fill-opacity="0.35"/>
+  <!-- Signature DFW Status Pip -->
+  <circle cx="256" cy="404" r="7" fill="#F59E0B"/>
+</svg>

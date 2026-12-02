@@ -1,16 +1,17 @@
 {
-    "name": "Obscurify Pro",
-    "short_name": "Obscurify",
-    "description": "Suite cryptographique locale & obfuscation d'images réversible",
-    "start_url": "./index.html",
-    "display": "standalone",
-    "background_color": "#08090e",
-    "theme_color": "#6366f1",
-    "icons": [
-        {
-            "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%236366f1'/><text y='70' x='18' font-size='60'>🔒</text></svg>",
-            "sizes": "any",
-            "type": "image/svg+xml"
-        }
-    ]
+  "name": "DFWBlur",
+  "short_name": "DFWBlur",
+  "description": "Suite cryptographique locale & obfuscation d'images réversible",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#08090e",
+  "theme_color": "#F59E0B",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
 }

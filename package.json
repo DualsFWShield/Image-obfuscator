@@ -1,0 +1,17 @@
+{
+    "version":  "1.0.0",
+    "name":  "dfwblur",
+    "description":  "Local cryptographic image obfuscation suite",
+    "scripts":  {
+                    "sync:www":  "node scripts/sync-www.js",
+                    "cap:sync":  "node scripts/sync-www.js \u0026\u0026 npx cap sync android"
+                },
+    "devDependencies":  {
+                            "@capacitor/cli":  "^6.1.2",
+                            "@capacitor/assets":  "^3.0.5",
+                            "@capacitor/core":  "^6.1.2",
+                            "sharp":  "^0.33.5",
+                            "@capacitor/android":  "^6.1.2"
+                        },
+    "private":  true
+}
